@@ -1,15 +1,15 @@
-## Explore the Atlas
+## Explore a region
 
-[Open the public development preview](https://persianmusicscales.github.io/international-music-scales-atlas/). Choose a tuning, then select a second one to compare their pitch positions. Changing the tonic changes the note labels while preserving the interval sizes. The page URL remembers your selections.
+[Open the Atlas](https://persianmusicscales.github.io/international-music-scales-atlas/). Select a map marker, click a covered country or use the region menu. China opens its pentatonic models. Arabic maqam opens the regional catalog. Greece offers ancient Greek, Byzantine and rebetiko entries. Choose a category, then a scale and tuning variant.
 
-## Read the diagrams
+## Work with the scale wheel
 
-Start at twelve o’clock and follow the circle clockwise. One complete turn is an octave, or 1,200 cents. Five equal divisions produce five 240-cent steps. Seven equal divisions produce steps of about 171.429 cents. Amber dots inside the first circle show the second tuning’s pitches. An open sequence has a beginning and an end and is drawn as a strip.
+The outer ring shows successive intervals. Drag the inner diatonic ring, press an arrow key with the wheel focused, or use the 50-cent buttons to transpose. The pitch spellings and signature update with the tonic. To explore another ordering, change **Start on degree**. A rotation is an exploratory construction. Its name and cultural interpretation require separate evidence.
 
-## What the preview contains
+Open tetrachords and extended models are shown as linear spans. The Western comparison reports conventional signatures where appropriate, custom offsets where needed and individual pitches for models with no unique signature.
 
-The five examples are generated from explicit mathematical rules. The map is available for navigation while geographic research entries are in preparation. Features and examples may change.
+## Collection and feedback
 
-## Feedback and reuse
+The regional catalog includes 216 tuning models across 17 geographic entries and links to its references. Interpretations are under review. The underlying research workbooks remain private.
 
-For a tuning correction or display issue, include the example name, tonic, browser, and expected result. [Open an issue](https://github.com/PersianMusicScales/international-music-scales-atlas/issues). For security concerns, use the repository’s private reporting channel. [Read the license](https://github.com/PersianMusicScales/international-music-scales-atlas/blob/main/LICENSE).
+[Report a correction](https://github.com/PersianMusicScales/international-music-scales-atlas/issues) with the model name, tonic and expected result. [Read the license](https://github.com/PersianMusicScales/international-music-scales-atlas/blob/main/LICENSE).
